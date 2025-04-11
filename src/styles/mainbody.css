@@ -1,0 +1,7 @@
+main {
+  flex-grow: 1;
+  width: 100%;
+  background-color: #fff;
+  padding: 1em;
+  overflow-y: auto;
+}

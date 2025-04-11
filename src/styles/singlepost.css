@@ -1,0 +1,29 @@
+.post {
+  padding: 1em;
+  background-color: hsl(0, 0%, 88%);
+  margin-bottom: 2em;
+  border-radius: 10px;
+}
+
+.post-title {
+  margin-bottom: 5px;
+}
+
+.post-time {
+  margin-bottom: 10px;
+}
+
+.link-post {
+  text-decoration: none;
+  color: inherit;
+}
+
+.delete-post {
+  border: none;
+  padding: 0.7em;
+  border-radius: 5px;
+  background-color: crimson;
+  color: #fff;
+  font-weight: bold;
+  margin-top: 1.2em;
+}
