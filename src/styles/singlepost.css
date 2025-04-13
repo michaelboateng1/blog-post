@@ -3,6 +3,7 @@
   background-color: hsl(0, 0%, 88%);
   margin-bottom: 2em;
   border-radius: 10px;
+  filter: drop-shadow(2px 2px 2px #333);
 }
 
 .post-title {
